@@ -1,7 +1,12 @@
-"""Write the single-word entry for this make.fun bounty."""
+"""Write the single-word entry for this make.fun bounty.
+
+The entry must be exactly one word with no surrounding whitespace,
+so ``main`` validates that constraint before writing it out.
+"""
 
 import os
 
+# The chosen word evokes light lingering after something beautiful ends.
 ENTRY = "afterglow"
 
 
